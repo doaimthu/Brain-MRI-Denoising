@@ -190,7 +190,7 @@ st.html("""
         letter-spacing: 2px;
         margin-bottom: 18px;
     ">
-        MEDICAL IMAGE PROCESSING · FINAL PROJECT DEMO OF GROUP 2
+        MEDICAL IMAGE PROCESSING · FINAL PROJECT DEMO OF GROUP 3
     </div>
 
     <div style="
