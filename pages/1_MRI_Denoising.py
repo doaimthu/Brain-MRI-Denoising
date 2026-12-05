@@ -468,8 +468,6 @@ noise_seed = st.sidebar.number_input(
 
 st.sidebar.divider()
 
-st.write("Compare All Methods")
-
 st.sidebar.divider()
 
 st.sidebar.markdown("### Filter Parameters")
