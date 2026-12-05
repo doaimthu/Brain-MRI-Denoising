@@ -16,6 +16,14 @@ st.set_page_config(
 # =====================================================
 # 2. CUSTOM CSS
 # =====================================================
+st.markdown("""
+<style>
+p {
+    text-align: justify;
+    text-justify: inter-word;
+}
+</style>
+""", unsafe_allow_html=True)
 
 st.markdown("""
 <style>
