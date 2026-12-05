@@ -466,16 +466,12 @@ noise_seed = st.sidebar.number_input(
     value=42
 )
 
-st.sidebar.divider()
-
-st.sidebar.markdown("### Denoising Method")
-
 method = st.selectbox(
     "Select Method",
     ["Compare All Methods"]
 )
 
-st.sidebar.divider()
+st.write("Compare All Methods")
 
 st.sidebar.markdown("### Filter Parameters")
 
