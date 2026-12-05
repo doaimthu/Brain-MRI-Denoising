@@ -22,7 +22,7 @@ st.markdown("""
 
 /* Main background */
 .stApp {
-    background-color: #F4F7FB;
+    background-color: var(--main-bg) !important;
 }
 
 /* Main content width */
@@ -81,11 +81,10 @@ st.markdown("""
 
 /* Card styling */
 [data-testid="stVerticalBlockBorderWrapper"] {
-    background-color: white;
-    border: 1px solid #E2EAF2;
+    background-color: var(--card-bg) !important;
+    border: 1px solid var(--border-color) !important;
     border-radius: 14px;
 }
-
 
 /* Main content text color */
 [data-testid="stAppViewContainer"] .main {
