@@ -640,7 +640,7 @@ st.markdown(
         <b>NEUROVISION</b><br>
         Brain MRI Denoising and Edge Preservation<br>
         Medical Image Processing Final Project<br>
-        <b>Group 2</b><br>
+        <b>Group 3</b><br>
         Đỗ Anh Thư<br>
         Trần Quang Huy<br>
         Nguyễn Lê Hạnh Dung<br>
