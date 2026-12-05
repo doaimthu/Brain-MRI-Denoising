@@ -468,6 +468,15 @@ noise_seed = st.sidebar.number_input(
 
 st.sidebar.divider()
 
+st.sidebar.markdown("### Denoising Method")
+
+method = st.selectbox(
+    "Select Method",
+    ["Compare All Methods"]
+)
+
+st.sidebar.divider()
+
 st.sidebar.markdown("### Filter Parameters")
 
 st.sidebar.caption("Gaussian: sigma = 1.2")
