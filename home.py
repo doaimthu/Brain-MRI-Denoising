@@ -419,68 +419,6 @@ with method4:
             use_container_width=True
         )
 
-
-# =====================================================
-# 7. PERFORMANCE EVALUATION
-# =====================================================
-
-st.markdown(
-    '<div class="section-heading">Performance Evaluation</div>',
-    unsafe_allow_html=True
-)
-
-st.markdown(
-    '<div class="section-subheading">'
-    'Three complementary metrics are used to evaluate denoising performance.'
-    '</div>',
-    unsafe_allow_html=True
-)
-
-metric1, metric2, metric3 = st.columns(3, gap="medium")
-
-
-# PSNR
-with metric1:
-    with st.container(border=True):
-
-        st.markdown("## PSNR")
-
-        st.markdown("**Peak Signal-to-Noise Ratio**")
-
-        st.write(
-            "Measures pixel-wise reconstruction quality. "
-            "Higher values generally indicate lower reconstruction error."
-        )
-
-        st.caption("Reference: MathWorks")
-
-        st.link_button(
-            "Learn about PSNR ↗",
-            "https://www.mathworks.com/help/images/ref/psnr.html",
-            use_container_width=True
-        )
-
-
-# SSIM
-with metric2:
-    with st.container(border=True):
-
-        st.markdown("## SSIM")
-
-        st.markdown("**Structural Similarity Index Measure**")
-
-        st.write(
-            "Evaluates image similarity based on luminance, "
-            "contrast, and structural information."
-        )
-
-        st.caption("Reference: Wang et al. (2004)")
-
-        st.link_button(
-            label="Learn about SSIM ↗",
-            url="https://www.mathworks.com/help/images/ref/ssim.html",
-            use_container_width=True
-)
 # =====================================================
 # 7. PERFORMANCE EVALUATION
 # =====================================================
