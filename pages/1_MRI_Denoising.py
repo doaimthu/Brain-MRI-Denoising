@@ -470,16 +470,7 @@ st.sidebar.divider()
 
 st.sidebar.markdown("### Denoising Method")
 
-method = st.sidebar.selectbox(
-    "Select method",
-    [
-        "Compare All Methods",
-        "Gaussian Filter",
-        "Median Filter",
-        "Bilateral Filter",
-        "FFT-LPF"
-    ]
-)
+method = st.write("Compare All Methods")
 
 st.sidebar.divider()
 
@@ -683,7 +674,7 @@ if "mri_result" in st.session_state:
     st.divider()
 
     st.markdown(
-        '<div class="section-heading">4. Denoising Results</div>',
+        '<div class="section-heading">3. Denoising Results</div>',
         unsafe_allow_html=True
     )
 
