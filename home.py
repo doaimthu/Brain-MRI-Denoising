@@ -639,12 +639,12 @@ st.markdown(
     <div class="footer-text">
         <b>NEUROVISION</b><br>
         Brain MRI Denoising and Edge Preservation<br>
-        Medical Image Processing Final Project
-        Group 2
-        Đỗ Anh Thư
-        Trần Quang Huy
-        Nguyễn Lê Hạnh Dung
-        Đinh Thị Linh Trâm
+        Medical Image Processing Final Project<br>
+        Group 2<br>
+        Đỗ Anh Thư<br>
+        Trần Quang Huy<br>
+        Nguyễn Lê Hạnh Dung<br>
+        Đinh Thị Linh Trâm<br>
     </div>
     """,
     unsafe_allow_html=True
