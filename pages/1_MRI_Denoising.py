@@ -886,5 +886,5 @@ if "mri_result" in st.session_state:
 st.divider()
 
 st.caption(
-    "NeuroVision AI | Brain MRI Denoising and Edge Preservation"
+    "NeuroVision | Brain MRI Denoising and Edge Preservation"
 )
