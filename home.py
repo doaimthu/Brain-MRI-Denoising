@@ -7,7 +7,7 @@ import streamlit as st
 # =====================================================
 
 st.set_page_config(
-    page_title="NeuroVision",
+    page_title="Máy Lọc Não",
     page_icon="🧠",
     layout="wide"
 )
@@ -199,7 +199,7 @@ st.html("""
         font-weight: 800;
         line-height: 1.2;
     ">
-        NeuroVision
+        Máy Lọc Não
     </div>
 
     <div style="
@@ -575,7 +575,7 @@ st.divider()
 st.markdown(
     """
     <div class="footer-text">
-        <b>NEUROVISION</b><br>
+        <b>Máy Lọc Não</b><br>
         Brain MRI Denoising and Edge Preservation<br>
         Medical Image Processing Final Project<br>
         <b>Group 3</b><br>
