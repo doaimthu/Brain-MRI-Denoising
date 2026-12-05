@@ -2,7 +2,7 @@
 import streamlit as st
 
 st.set_page_config(
-    page_title="NeuroVision",
+    page_title="Máy Lọc Não",
     page_icon="🧠",
     layout="wide"
 )
