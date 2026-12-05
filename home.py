@@ -86,6 +86,26 @@ st.markdown("""
     border-radius: 14px;
 }
 
+/* Card text */
+.info-card,
+.info-card h3,
+.info-card p,
+.info-card li {
+    color: #243447 !important;
+}
+
+/* Metric cards */
+.metric-card,
+.metric-card p,
+.metric-card h2 {
+    color: #243447 !important;
+}
+
+/* Section descriptions */
+.section-description {
+    color: #64748b !important;
+}
+
 /* Metric styling */
 [data-testid="stMetricValue"] {
     color: #087E9B;
